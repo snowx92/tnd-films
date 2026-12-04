@@ -2,13 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { departmentLabel, founders, team, teamGroups, type TeamMember } from "@/data/team";
 import { site } from "@/data/site";
+import { FunkyAvatar } from "@/components/funky-avatar";
 import { Handwritten } from "@/components/handwritten";
 import { Reveal } from "@/components/reveal";
 import { TndLogo } from "@/components/tnd-logo";
 
 function TeamCard({ member }: { member: TeamMember }) {
-  const initials = `${member.first[0] ?? ""}${member.last[0] ?? ""}`;
-
   return (
     <article className="group relative flex aspect-[5/4] flex-col justify-between overflow-hidden rounded-md border border-ink/10 bg-canvas-raised p-5">
       {member.image ? (
@@ -17,17 +16,15 @@ function TeamCard({ member }: { member: TeamMember }) {
           alt={`${member.first} ${member.last}`}
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-          className="object-cover grayscale transition-[filter,transform] duration-700 ease-out group-hover:scale-[1.03] group-hover:grayscale-0"
+          className="object-cover object-[50%_18%] grayscale transition-[filter,transform] duration-700 ease-out group-hover:scale-[1.03] group-hover:grayscale-0"
         />
       ) : (
-        <span
-          aria-hidden="true"
-          className="font-display pointer-events-none absolute -right-4 -bottom-10 text-[12rem] leading-none tracking-tighter text-ink/[0.04] uppercase transition-colors duration-700 group-hover:text-signal/15"
-        >
-          {initials}
-        </span>
+        <FunkyAvatar
+          seed={`${member.first} ${member.last}`}
+          className="absolute inset-0 h-full w-full transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+        />
       )}
-      <div className="absolute inset-0 bg-linear-to-t from-canvas/90 via-transparent to-transparent" />
+      <div className="absolute inset-0 bg-linear-to-t from-canvas/90 via-transparent to-canvas/60" />
       <span className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-signal transition-transform duration-500 group-hover:scale-x-100" />
 
       <p className="relative w-fit text-[10px] font-medium tracking-[0.18em] uppercase">

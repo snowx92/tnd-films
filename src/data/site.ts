@@ -74,6 +74,35 @@ export const clients = [
   "Sekka",
 ] as const;
 
+export type ClientLogo = {
+  name: string;
+  /** A white mark on transparent, trimmed to its edges. */
+  src: string;
+  width: number;
+  height: number;
+};
+
+/** The client marks shown in the marquee, from the logos folder on Drive. */
+export const clientLogos: ClientLogo[] = [
+  { name: "Audi", src: "/media/clients/audi.png", width: 681, height: 240 },
+  { name: "Red Bull", src: "/media/clients/red-bull.png", width: 375, height: 240 },
+  { name: "National Motors", src: "/media/clients/national-motors.png", width: 753, height: 240 },
+  { name: "Sakura", src: "/media/clients/sakura.png", width: 239, height: 240 },
+  { name: "4Matic", src: "/media/clients/4matic.png", width: 726, height: 240 },
+  { name: "Wudd", src: "/media/clients/wudd.png", width: 286, height: 240 },
+  { name: "Cove", src: "/media/clients/cove.png", width: 959, height: 240 },
+  { name: "Client brand", src: "/media/clients/brand-11.png", width: 349, height: 240 },
+  { name: "La Pizza Alforno", src: "/media/clients/la-pizza.png", width: 1824, height: 240 },
+  { name: "Digination", src: "/media/clients/digination.png", width: 265, height: 240 },
+  { name: "Freedom Music", src: "/media/clients/freedom-music.png", width: 752, height: 240 },
+  { name: "El Agha", src: "/media/clients/el-agha.png", width: 241, height: 240 },
+  { name: "Underrated", src: "/media/clients/underrated.png", width: 563, height: 240 },
+  { name: "Client brand", src: "/media/clients/brand-12.png", width: 284, height: 240 },
+  { name: "Wegoo", src: "/media/clients/wegoo.png", width: 660, height: 240 },
+  { name: "ALTR", src: "/media/clients/altr.png", width: 277, height: 240 },
+  { name: "Client brand", src: "/media/clients/brand-19.png", width: 220, height: 240 },
+];
+
 export const verticals: {
   id: Category;
   title: string;

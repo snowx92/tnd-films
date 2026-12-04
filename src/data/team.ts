@@ -12,7 +12,7 @@ export type TeamMember = {
   last: string;
   role: string;
   department: Department;
-  /** Portrait path once the team shoot is done; initials are shown until then. */
+  /** Portrait path from the team shoot; without one an illustrated avatar is drawn. */
   image?: string;
 };
 
@@ -49,22 +49,22 @@ export const teamGroups: { title: string; departments: Department[] }[] = [
 ];
 
 export const team: TeamMember[] = [
-  { first: "Kareem", last: "Zahran", role: "Founder & Chairman", department: "founders" },
-  { first: "Marwan", last: "Helaly", role: "Co-founder & Executive Producer", department: "founders" },
-  { first: "Adam", last: "Zahera", role: "Co-founder & Executive Producer", department: "founders" },
-  { first: "Solly", last: "Man", role: "Co-founder & DOP", department: "founders" },
+  { first: "Kareem", last: "Zahran", role: "Founder & Chairman", department: "founders", image: "/media/team/kareem-zahran.jpg" },
+  { first: "Marwan", last: "Helaly", role: "Co-founder & Executive Producer", department: "founders", image: "/media/team/marwan-helaly.jpg" },
+  { first: "Adam", last: "Zahera", role: "Co-founder & Executive Producer", department: "founders", image: "/media/team/adam-zahera.jpg" },
+  { first: "Solly", last: "Man", role: "Co-founder & DOP", department: "founders", image: "/media/team/solly-man.jpg" },
   { first: "Momen", last: "Amin", role: "Co-founder & Director", department: "founders" },
-  { first: "Nour", last: "Magdy", role: "Head of Creative Team", department: "creative" },
+  { first: "Nour", last: "Magdy", role: "Head of Creative Team", department: "creative", image: "/media/team/nour-magdy.jpg" },
   { first: "Habiba", last: "Nehad", role: "Creative Director", department: "creative" },
-  { first: "Hala", last: "Mohamed", role: "Creative Director", department: "creative" },
+  { first: "Hala", last: "Mohamed", role: "Creative Director", department: "creative", image: "/media/team/hala-mohamed.jpg" },
   { first: "Mostafa", last: "Yasser", role: "Head of Business Developers", department: "business" },
-  { first: "Menna", last: "Galal", role: "Business Developer Lead", department: "business" },
+  { first: "Menna", last: "Galal", role: "Business Developer Lead", department: "business", image: "/media/team/menna-galal.jpg" },
   { first: "Yasmin", last: "Amr", role: "Business Developer", department: "business" },
   { first: "Ali", last: "Ashraf", role: "Producer", department: "production" },
   { first: "Mohamed", last: "Mosa", role: "Producer", department: "production" },
-  { first: "Zeyad", last: "Nour", role: "Editor", department: "post" },
-  { first: "Hatem", last: "", role: "Editor", department: "post" },
-  { first: "Youssef", last: "Eid", role: "Assistant Camera & Photo Editor", department: "camera" },
+  { first: "Zeyad", last: "Nour", role: "Editor", department: "post", image: "/media/team/zeyad-nour.jpg" },
+  { first: "Hatem", last: "", role: "Editor", department: "post", image: "/media/team/hatem.jpg" },
+  { first: "Youssef", last: "Eid", role: "Assistant Camera & Photo Editor", department: "camera", image: "/media/team/youssef-eid.jpg" },
   { first: "Ahmed", last: "Gamal", role: "Head of Legal Department", department: "legal" },
 ];
 
