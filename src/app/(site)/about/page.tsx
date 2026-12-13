@@ -70,7 +70,6 @@ const servicePosters = [
   { src: "/media/posters/production.jpg", alt: "Production: turning vision into moving images." },
 ] as const;
 
-const heroStills = ["/media/bts/b12.jpg", "/media/bts/b11.jpg", "/media/bts/b16.jpg"] as const;
 const faces = team.filter((member) => member.image);
 
 function Eyebrow({ children }: { children: string }) {
@@ -84,27 +83,9 @@ function Eyebrow({ children }: { children: string }) {
 export default function AboutPage() {
   return (
     <div className="pt-16 md:pt-20">
-      {/* Hero: copy on the left, the crew at work bleeding off the right edge. */}
-      <section className="relative overflow-hidden md:min-h-[82svh]">
-        <div className="relative flex h-[58svh] gap-1 md:absolute md:inset-y-0 md:right-0 md:left-[34%] md:h-auto">
-          {heroStills.map((src, index) => (
-            <div key={src} className="relative flex-1 overflow-hidden">
-              <Image
-                src={src}
-                alt={index === 0 ? "The TND crew lining up a shot" : ""}
-                fill
-                loading="eager"
-                fetchPriority={index === 0 ? "high" : undefined}
-                sizes="(min-width: 768px) 22vw, 34vw"
-                className="object-cover"
-              />
-            </div>
-          ))}
-          <div className="absolute inset-0 bg-linear-to-t from-canvas via-canvas/20 to-canvas/30 md:bg-linear-to-r md:from-canvas md:via-canvas/35 md:to-canvas/10" />
-          <div className="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-canvas to-transparent" />
-        </div>
-
-        <div className="relative z-10 -mt-24 px-5 pb-16 md:mt-0 md:flex md:min-h-[82svh] md:max-w-[46rem] md:flex-col md:justify-center md:px-8 md:py-24 lg:px-14">
+      {/* Hero */}
+      <section className="relative">
+        <div className="px-5 py-20 md:flex md:min-h-[70svh] md:flex-col md:justify-center md:px-8 md:py-24 lg:px-14">
           <Reveal>
             <p className="text-[11px] tracking-[0.32em] text-ink/80 uppercase">About TND</p>
             <h1 className="font-display mt-4 text-[clamp(3.6rem,9vw,8rem)] leading-[0.84] tracking-tight uppercase">
