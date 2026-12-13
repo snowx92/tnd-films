@@ -56,7 +56,7 @@ export const team: TeamMember[] = [
   { first: "Momen", last: "Amin", role: "Co-founder & Director", department: "founders" },
   { first: "Nour", last: "Magdy", role: "Head of Creative Team", department: "creative", image: "/media/team/nour-magdy.jpg" },
   { first: "Habiba", last: "Nehad", role: "Creative Director", department: "creative" },
-  { first: "Hala", last: "Mohamed", role: "Creative Director", department: "creative", image: "/media/team/hala-mohamed.jpg" },
+  { first: "Hana", last: "", role: "Creative Director", department: "creative", image: "/media/team/hana.jpg" },
   { first: "Mostafa", last: "Yasser", role: "Head of Business Developers", department: "business" },
   { first: "Menna", last: "Galal", role: "Business Developer Lead", department: "business", image: "/media/team/menna-galal.jpg" },
   { first: "Yasmin", last: "Amr", role: "Business Developer", department: "business" },

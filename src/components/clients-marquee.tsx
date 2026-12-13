@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef } from "react";
-import { clientLogos, clients, type ClientLogo } from "@/data/site";
+import { clientCount, clientLogos, type ClientLogo } from "@/data/site";
 import { gsap, prefersReducedMotion } from "@/lib/gsap";
 import { cn } from "@/lib/utils";
 
@@ -66,7 +66,7 @@ export function ClientsMarquee() {
           Selected clients
         </p>
         <p className="text-[11px] tracking-[0.28em] text-mute uppercase">
-          {clients.length} brands and artists
+          {clientCount} brands and artists
         </p>
       </div>
       <div className="flex flex-col gap-8 md:gap-10">

@@ -13,7 +13,7 @@ function TeamCard({ member }: { member: TeamMember }) {
       {member.image ? (
         <Image
           src={member.image}
-          alt={`${member.first} ${member.last}`}
+          alt={`${member.first} ${member.last}`.trim()}
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           className="object-cover object-[50%_18%] grayscale transition-[filter,transform] duration-700 ease-out group-hover:scale-[1.03] group-hover:grayscale-0"

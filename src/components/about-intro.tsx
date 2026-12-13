@@ -1,6 +1,6 @@
 import { Handwritten } from "@/components/handwritten";
 import { Reveal } from "@/components/reveal";
-import { site } from "@/data/site";
+import { clientCount, site } from "@/data/site";
 
 export const aboutCopy = [
   "TND Films is an independent creative production house in Maadi, Cairo. We make films, commercials and visual content for brands and artists.",
@@ -9,7 +9,7 @@ export const aboutCopy = [
 ] as const;
 
 const stats = [
-  { value: "30+", label: "Brands and artists" },
+  { value: clientCount, label: "Brands and artists" },
   { value: "5", label: "Verticals" },
   { value: "1", label: "Roof: concept to grade" },
   { value: "17", label: "People on the crew" },

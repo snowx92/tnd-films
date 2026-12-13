@@ -40,6 +40,9 @@ export const nav = [
   { href: "/contact", label: "Contact" },
 ] as const;
 
+/** How many brands and artists TND has worked with, as shown on the site. */
+export const clientCount = "120+";
+
 /** Every brand from the website brief, in marquee order. */
 export const clients = [
   "Audi",
@@ -175,21 +178,24 @@ export const processSteps = [
     title: "Creative",
     note: "the treatment",
     copy: "Concepting, mood, story and visual direction. Every shoot starts as a written treatment and a board the whole crew can read.",
-    image: "/media/bts/b10.jpg",
+    image: "/media/posters/creative.jpg",
+    tagline: "Strategy, stories, and ideas with purpose.",
   },
   {
     id: "02",
     title: "Pre-production",
     note: "the plan",
     copy: "Planning, casting, locations, scheduling and logistics. The ugly list that makes the pretty day possible.",
-    image: "/media/bts/b13.jpg",
+    image: "/media/posters/pre-production.jpg",
+    tagline: "Every detail planned before the camera rolls.",
   },
   {
     id: "03",
     title: "Production",
     note: "on set",
     copy: "Directing, cinematography, lighting and bringing it to life. Our own crew, our own kit, one call sheet.",
-    image: "/media/bts/b14.jpg",
+    image: "/media/posters/production.jpg",
+    tagline: "Turning vision into moving images.",
   },
   {
     id: "04",
@@ -197,6 +203,7 @@ export const processSteps = [
     note: "the grade",
     copy: "Edit, grade, sound and motion. Delivered in every ratio, built to perform where it matters.",
     image: "/media/work/lmnl/s07.jpg",
+    tagline: "Edit, grade, sound and motion.",
   },
 ] as const;
 
